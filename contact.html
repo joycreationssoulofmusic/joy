@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Joy Creations</title>
+    <link rel="icon" type="image/jpeg" href="images/logo-events.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body>
+    <div id="site-navbar"></div>
+
+    <main>
+      <div class="breadcrumbs-bar">
+        <div class="container">
+          <a href="index.html" style="color: #e4e4ec;">Home</a>
+          <span style="margin: 0 8px; color: #70707a;">&raquo;</span>
+          <span class="crumb-current">Contact</span>
+        </div>
+      </div>
+
+      <section class="subpage-hero" style="background: linear-gradient(180deg, #5b1885 0%, #160725 60%, #000000 100%);">
+        <div class="container">
+          <span class="eyebrow">LET&rsquo;S CREATE SOMETHING MEMORABLE</span>
+          <h1>Contact Joy Creations</h1>
+          <p>
+            Reach out for live band bookings, corporate auditorium events, school annual-day
+            choreography, Trinity College London coaching or studio recording.
+          </p>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; margin-top: 44px; padding-top: 34px; border-top: 1px solid rgba(255,255,255,0.18);">
+            <div>
+              <h3 style="color: #ff6f61; font-family: var(--font-sans); font-size: 17px; font-weight: 600; margin: 0 0 10px;">Studio &amp; Base</h3>
+              <p style="font-size: 14.5px; color: #ffffff;">
+                Joy Creations — Music, Dance &amp; Production Studio<br />
+                Bengaluru, Karnataka, India
+              </p>
+            </div>
+
+            <div>
+              <h3 style="color: #ff6f61; font-family: var(--font-sans); font-size: 17px; font-weight: 600; margin: 0 0 10px;">Direct Phone</h3>
+              <div style="display: flex; flex-direction: column; gap: 6px;">
+                <a href="tel:8431314137" style="font-size: 15px; color: #ffffff;">+91 8431314137</a>
+                <a href="tel:9380563677" style="font-size: 15px; color: #ffffff;">+91 9380563677</a>
+              </div>
+            </div>
+
+            <div>
+              <h3 style="color: #ff6f61; font-family: var(--font-sans); font-size: 17px; font-weight: 600; margin: 0 0 10px;">Official Email</h3>
+              <div style="display: flex; flex-direction: column; gap: 6px;">
+                <a href="mailto:joycreationssoulofmusic@gmail.com" style="font-size: 14px; color: #ffffff; word-break: break-all;">joycreationssoulofmusic@gmail.com</a>
+                <a href="mailto:joycreationsdanceandmusicstudio@gmail.com" style="font-size: 14px; color: #ffffff; word-break: break-all;">joycreationsdanceandmusicstudio@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding" style="background: #ffffff; color: #111111;">
+        <div class="container" style="max-width: 880px;">
+          <div style="text-align: center; margin-bottom: 30px;">
+            <h2 class="serif-heading" style="font-size: 36px; color: #111111;">Send an Inquiry or Booking Request</h2>
+            <p style="color: #4c4c58; font-size: 15px;">Choose a category below and share your event date, school program or training interest.</p>
+          </div>
+
+          <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 28px;">
+            <button type="button" class="contact-cat-btn" data-category="Events & Live Shows" style="padding: 10px 22px; border-radius: 30px; border: 2px solid #5b1885; background: #5b1885; color: #ffffff; font-weight: 600; font-size: 13px;">
+              Events &amp; Live Shows
+            </button>
+            <button type="button" class="contact-cat-btn" data-category="Music & Dance Studio" style="padding: 10px 22px; border-radius: 30px; border: 2px solid #5b1885; background: transparent; color: #5b1885; font-weight: 600; font-size: 13px;">
+              Music &amp; Dance Studio
+            </button>
+            <button type="button" class="contact-cat-btn" data-category="Production & Live Sound" style="padding: 10px 22px; border-radius: 30px; border: 2px solid #5b1885; background: transparent; color: #5b1885; font-weight: 600; font-size: 13px;">
+              Production &amp; Live Sound
+            </button>
+          </div>
+
+          <div id="contact-sent-box" style="display: none; background: #f3eef8; border: 2px solid #5b1885; border-radius: 14px; padding: 32px; text-align: center;">
+            <h3 id="contact-sent-title" style="font-family: var(--font-serif); font-size: 26px; margin: 0 0 8px;">Inquiry Received</h3>
+            <p style="color: #33333d; margin-bottom: 18px;">
+              Thank you for contacting Joy Creations. For immediate assistance, please call
+              <strong>8431314137 / 9380563677</strong> or email
+              <strong>joycreationssoulofmusic@gmail.com</strong>.
+            </p>
+            <button type="button" id="contact-reset-btn" class="btn-yellow-pill">Send Another Inquiry</button>
+          </div>
+
+          <form id="contact-inquiry-form" style="background: #f8f8fb; border: 1px solid #e1e1ea; border-radius: 16px; padding: 32px; display: grid; gap: 18px;">
+            <div id="contact-selected-label" style="font-size: 13px; font-weight: 600, color: #5b1885; color: #5b1885;">
+              Selected Category: Events &amp; Live Shows
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+              <input id="contact-name" type="text" required placeholder="Your Name / Organization *" style="padding: 13px 16px; border-radius: 10px; border: 1px solid #cfd0dc; font-family: var(--font-sans); font-size: 14px;" />
+              <input id="contact-phone" type="tel" placeholder="Phone Number *" style="padding: 13px 16px; border-radius: 10px; border: 1px solid #cfd0dc; font-family: var(--font-sans); font-size: 14px;" />
+            </div>
+
+            <input id="contact-email" type="email" placeholder="Email Address" style="padding: 13px 16px; border-radius: 10px; border: 1px solid #cfd0dc; font-family: var(--font-sans); font-size: 14px;" />
+
+            <textarea id="contact-message" rows="4" placeholder="Tell us about your events &amp; live shows requirements (dates, venue, number of performers or classes)..." style="padding: 13px 16px; border-radius: 10px; border: 1px solid #cfd0dc; font-family: var(--font-sans); font-size: 14px; resize: vertical;"></textarea>
+
+            <div>
+              <button type="submit" class="btn-yellow-pill">Submit Inquiry</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-client.js?v=sb2"></script>
+    <script src="js/services/supabase-api.js?v=sb2"></script>
+    <script src="js/main.js?v=sb2"></script>
+  </body>
+</html>
